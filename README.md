@@ -25,7 +25,11 @@ live preview : https://devjack404.github.io/Portofolio/
 Proyek ini dibangun sebagai situs web statis (*vanilla*) dengan fokus pada *front-end*:
 
 * **HTML5:** Struktur semantik dasar halaman web.
-* **Tailwind CSS:** Digunakan untuk *styling* melalui CDN, memungkinkan pengembangan antarmuka yang cepat dan berbasis utilitas.
-* **CSS3 (Custom):** Terdapat *styling* tambahan di file `css/style.css`.
+* **Tailwind CSS:** Digunakan untuk *styling* berbasis utilitas. Sumbernya `css/input.css`, hasil *build*-nya `css/style.css`.
+* **CSS3 (Custom):** Terdapat *styling* tambahan di file `css/input.css`.
 * **Vanilla JavaScript (ES6+):** Digunakan untuk menambahkan interaktivitas dasar seperti *smooth scroll* dan *toggle* menu.
 * **Font Awesome:** Digunakan untuk ikon-ikon yang ada di situs.
+
+### Mengubah tampilan
+
+Jalankan `npm install` sekali, lalu `npm run build` setiap kali mengubah *class* Tailwind di `index.html` (atau `npm run dev` agar otomatis).

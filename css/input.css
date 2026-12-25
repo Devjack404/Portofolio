@@ -1,0 +1,51 @@
+/* Source styles. Run `npm run build` after changing classes in index.html. */
+@import "tailwindcss" source(none);
+@source "../index.html";
+@source "../js";
+
+@theme {
+  --font-sans: 'Space Grotesk', sans-serif;
+  --font-mono: 'Space Mono', monospace;
+
+  --color-primary-bg: var(--bg-primary);
+  --color-accent-bg: var(--bg-accent);
+  --color-panel-bg: var(--bg-panel);
+  --color-accent-cream: var(--accent-cream);
+  --color-text-primary: var(--text-primary);
+  --color-text-muted: var(--text-muted);
+  --color-border-dark: var(--border-dark);
+  --color-border-light: var(--border-light);
+
+  --animate-marquee: marquee 25s linear infinite;
+
+  @keyframes marquee {
+    from {
+      transform: translateX(0);
+    }
+    to {
+      transform: translateX(-50%);
+    }
+  }
+}
+
+:root {
+  --bg-primary: #000000;
+  --bg-accent: #0A0A0A;
+  --bg-panel: #111111;
+  --accent-cream: #F4F4F0;
+  --text-primary: #FFFFFF;
+  --text-muted: #B3B3B3;
+  --border-dark: #2C2C2C;
+  --border-light: #FFFFFF;
+}
+
+.light-mode {
+  --bg-primary: #F4F4F0;
+  --bg-accent: #FFFFFF;
+  --bg-panel: #EAEAEA;
+  --accent-cream: #000000;
+  --text-primary: #000000;
+  --text-muted: #555555;
+  --border-dark: #CCCCCC;
+  --border-light: #000000;
+}

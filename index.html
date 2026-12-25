@@ -3,7 +3,6 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
     
     <!-- Google Fonts -->
@@ -11,56 +10,24 @@
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@700;800;900&family=Space+Mono:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet">
 
-    <style type="text/tailwindcss">
-      @theme {
-        --font-sans: 'Space Grotesk', sans-serif;
-        --font-mono: 'Space Mono', monospace;
+    <link rel="stylesheet" href="css/style.css">
+    <title>Juan Richard | Web Developer</title>
+    <meta name="description" content="Portfolio of Juan Richard, a web developer building websites, web apps and browser games with HTML, Tailwind CSS and JavaScript.">
+    <link rel="canonical" href="https://devjack404.github.io/Portofolio/">
 
-        --color-primary-bg: var(--bg-primary);
-        --color-accent-bg: var(--bg-accent);
-        --color-panel-bg: var(--bg-panel);
-        --color-accent-cream: var(--accent-cream);
-        --color-text-primary: var(--text-primary);
-        --color-text-muted: var(--text-muted);
-        --color-border-dark: var(--border-dark);
-        --color-border-light: var(--border-light);
+    <!-- Link preview (WhatsApp, LinkedIn, Facebook, X) -->
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://devjack404.github.io/Portofolio/">
+    <meta property="og:title" content="Juan Richard | Web Developer">
+    <meta property="og:description" content="Portfolio of Juan Richard, a web developer building websites, web apps and browser games with HTML, Tailwind CSS and JavaScript.">
+    <meta property="og:image" content="https://devjack404.github.io/Portofolio/images/og-image.jpg">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta property="og:image:alt" content="Juan Richard, Web Developer">
+    <meta name="twitter:card" content="summary_large_image">
 
-        --animate-marquee: marquee 25s linear infinite;
-
-        @keyframes marquee {
-          from {
-            transform: translateX(0);
-          }
-          to {
-            transform: translateX(-50%);
-          }
-        }
-      }
-
-      :root {
-        --bg-primary: #000000;
-        --bg-accent: #0A0A0A;
-        --bg-panel: #111111;
-        --accent-cream: #F4F4F0;
-        --text-primary: #FFFFFF;
-        --text-muted: #B3B3B3;
-        --border-dark: #2C2C2C;
-        --border-light: #FFFFFF;
-      }
-
-      .light-mode {
-        --bg-primary: #F4F4F0;
-        --bg-accent: #FFFFFF;
-        --bg-panel: #EAEAEA;
-        --accent-cream: #000000;
-        --text-primary: #000000;
-        --text-muted: #555555;
-        --border-dark: #CCCCCC;
-        --border-light: #000000;
-      }
-    </style>
-    <title>Juan Richard Portofolio</title>
-    <link rel="icon" type="image/png" href="">
+    <link rel="icon" type="image/png" href="images/favicon.png">
+    <link rel="apple-touch-icon" href="images/favicon.png">
     <script src="js/script.js" defer></script>
     <script src="https://s.pageclip.co/v1/pageclip.js" charset="utf-8"></script>
     <link rel="stylesheet" href="https://s.pageclip.co/v1/pageclip.css" media="screen">
@@ -123,8 +90,8 @@
                             Hello, I'm Juan Richard -<br>Web Developer
                         </h1>
                         <p class="text-xs text-text-muted leading-relaxed mb-8">
-                            I love coding and design beautifully simple things,<br>
-                            and I love what I do. Just simple like that!
+                            I love coding and designing beautifully simple things,<br>
+                            and I love what I do. Simple as that!
                         </p>
                     </div>
                     
@@ -132,7 +99,7 @@
                     <div class="flex flex-wrap gap-2.5">
                         <a href="https://www.instagram.com/juansabarofek/" class="flex-1 text-center bg-panel-bg hover:bg-accent-cream hover:text-primary-bg text-text-primary py-3 px-4 border border-border-dark transition-all duration-300 text-xs font-bold uppercase" target="_blank">Instagram</a>
                         <a href="https://www.facebook.com/juan.sabarofek.9" class="flex-1 text-center bg-panel-bg hover:bg-accent-cream hover:text-primary-bg text-text-primary py-3 px-4 border border-border-dark transition-all duration-300 text-xs font-bold uppercase" target="_blank">Facebook</a>
-                        <a href="https://github.com/Devjack404" class="flex-1 text-center bg-panel-bg hover:bg-accent-cream hover:text-primary-bg text-text-primary py-3 px-4 border border-border-dark transition-all duration-300 text-xs font-bold uppercase" target="_blank">Git Hub</a>
+                        <a href="https://github.com/Devjack404" class="flex-1 text-center bg-panel-bg hover:bg-accent-cream hover:text-primary-bg text-text-primary py-3 px-4 border border-border-dark transition-all duration-300 text-xs font-bold uppercase" target="_blank">GitHub</a>
                     </div>
                 </div>
 
@@ -211,12 +178,12 @@
                                 <span class="text-accent-cream border border-border-dark px-2 py-0.5 bg-panel-bg transition-colors duration-300">SOURCE CODE</span>
                             </div>
                             <div class="border border-border-dark overflow-hidden mb-4 bg-primary-bg aspect-[16/10] flex items-center justify-center transition-colors duration-300">
-                                <img src="./images/Pomodoro.png" alt="Project 1" class="w-full h-full object-cover filter grayscale hover:grayscale-0 transition-all duration-300">
+                                <img src="./images/Pomodoro.webp" alt="Pomodoro Timer website" class="w-full h-full object-cover filter grayscale hover:grayscale-0 transition-all duration-300">
                             </div>
                             <h3 class="text-lg font-sans font-bold text-text-primary mb-2 uppercase">Pomodoro Website</h3>
-                            <p class="text-xs text-text-muted leading-relaxed mb-6">Pomodoro Timer (Vanilla JS): Frontend timer dengan mode 25/5/15, lo-fi music player, dan animasi GSAP. Didesain untuk fokus.</p>
+                            <p class="text-xs text-text-muted leading-relaxed mb-6">A focus timer with 25/5/15 modes, a lo-fi music player and GSAP animations. Built with Vanilla JS.</p>
                         </div>
-                        <a href="https://github.com/Devjack404/Pomodoro-Timer" class="inline-block text-center text-xs font-bold text-primary-bg bg-accent-cream hover:bg-text-primary hover:text-accent-cream py-2.5 px-4 border border-border-light transition-all duration-300 uppercase" target="_blank">View Git-Hub Project</a>
+                        <a href="https://github.com/Devjack404/Pomodoro-Timer" class="inline-block text-center text-xs font-bold text-primary-bg bg-accent-cream hover:bg-text-primary hover:text-accent-cream py-2.5 px-4 border border-border-light transition-all duration-300 uppercase" target="_blank">View GitHub Project</a>
                     </div>
 
                     <!-- Card 2 -->
@@ -227,12 +194,12 @@
                                 <span class="text-accent-cream border border-border-dark px-2 py-0.5 bg-panel-bg transition-colors duration-300">LIVE PREVIEW</span>
                             </div>
                             <div class="border border-border-dark overflow-hidden mb-4 bg-primary-bg aspect-[16/10] flex items-center justify-center transition-colors duration-300">
-                                <img src="./images/Art_Gallery.png" alt="Project 2" class="w-full h-full object-cover filter grayscale hover:grayscale-0 transition-all duration-300">
+                                <img src="./images/Art_Gallery.png" alt="Art Gallery website" class="w-full h-full object-cover filter grayscale hover:grayscale-0 transition-all duration-300">
                             </div>
                             <h3 class="text-lg font-sans font-bold text-text-primary mb-2 uppercase">Art Gallery</h3>
-                            <p class="text-xs text-text-muted leading-relaxed mb-6">This project i create to help my friend Echa to show her arts</p>
+                            <p class="text-xs text-text-muted leading-relaxed mb-6">A gallery website I created to help my friend Echa showcase her art.</p>
                         </div>
-                        <a href="https://echaarts.app/pages/index.html" class="inline-block text-center text-xs font-bold text-primary-bg bg-accent-cream hover:bg-text-primary hover:text-accent-cream py-2.5 px-4 border border-border-light transition-all duration-300 uppercase">Live Preview !</a>
+                        <a href="https://echaarts.app/pages/index.html" class="inline-block text-center text-xs font-bold text-primary-bg bg-accent-cream hover:bg-text-primary hover:text-accent-cream py-2.5 px-4 border border-border-light transition-all duration-300 uppercase">Live Preview</a>
                     </div>
 
                     <!-- Card 3 -->
@@ -243,12 +210,12 @@
                                 <span class="text-accent-cream border border-border-dark px-2 py-0.5 bg-panel-bg transition-colors duration-300">LIVE PREVIEW</span>
                             </div>
                             <div class="border border-border-dark overflow-hidden mb-4 bg-primary-bg aspect-[16/10] flex items-center justify-center transition-colors duration-300">
-                                <img src="./images/Jago_Bicara.png" alt="Project 3" class="w-full h-full object-cover filter grayscale hover:grayscale-0 transition-all duration-300">
+                                <img src="./images/Jago_Bicara.png" alt="Jago Bicara website" class="w-full h-full object-cover filter grayscale hover:grayscale-0 transition-all duration-300">
                             </div>
                             <h3 class="text-lg font-sans font-bold text-text-primary mb-2 uppercase">Jago Bicara</h3>
-                            <p class="text-xs text-text-muted leading-relaxed mb-6">This project is a live speech website that help peapole to practice their speech skills.</p>
+                            <p class="text-xs text-text-muted leading-relaxed mb-6">A web app that helps people practice and improve their public speaking skills.</p>
                         </div>
-                        <a href="https://jagobicara-577685837996.asia-southeast2.run.app" class="inline-block text-center text-xs font-bold text-primary-bg bg-accent-cream hover:bg-text-primary hover:text-accent-cream py-2.5 px-4 border border-border-light transition-all duration-300 uppercase">Live Preview !</a>
+                        <a href="https://jagobicara-577685837996.asia-southeast2.run.app" class="inline-block text-center text-xs font-bold text-primary-bg bg-accent-cream hover:bg-text-primary hover:text-accent-cream py-2.5 px-4 border border-border-light transition-all duration-300 uppercase">Live Preview</a>
                     </div>
 
                     <!-- Card 4 -->
@@ -259,12 +226,12 @@
                                 <span class="text-accent-cream border border-border-dark px-2 py-0.5 bg-panel-bg transition-colors duration-300">LIVE PREVIEW</span>
                             </div>
                             <div class="border border-border-dark overflow-hidden mb-4 bg-primary-bg aspect-[16/10] flex items-center justify-center transition-colors duration-300">
-                                <img src="./images/GitFind-Image.png" alt="Project 3" class="w-full h-full object-cover filter grayscale hover:grayscale-0 transition-all duration-300">
+                                <img src="./images/GitFind-Image.png" alt="GitFind profile search result" class="w-full h-full object-cover filter grayscale hover:grayscale-0 transition-all duration-300">
                             </div>
                             <h3 class="text-lg font-sans font-bold text-text-primary mb-2 uppercase">GitFind</h3>
                             <p class="text-xs text-text-muted leading-relaxed mb-6">A clean and simple web app to search any GitHub user and display their profile information in real time.</p>
                         </div>
-                        <a href="https://gitfind-liard.vercel.app" class="inline-block text-center text-xs font-bold text-primary-bg bg-accent-cream hover:bg-text-primary hover:text-accent-cream py-2.5 px-4 border border-border-light transition-all duration-300 uppercase">Live Preview !</a>
+                        <a href="https://gitfind-liard.vercel.app" class="inline-block text-center text-xs font-bold text-primary-bg bg-accent-cream hover:bg-text-primary hover:text-accent-cream py-2.5 px-4 border border-border-light transition-all duration-300 uppercase">Live Preview</a>
                     </div>
 
                     <!-- Card 5 -->
@@ -281,7 +248,7 @@
                             <p class="text-xs text-text-muted leading-relaxed mb-6">A browser slingshot game with three ninjas, three stages and a boss fight. Built with Vanilla JS, HTML5 Canvas and Matter.js physics. Best played on a laptop.</p>
                         </div>
                         <div class="grid grid-cols-2 gap-2.5">
-                            <a href="https://ninja-impactx.vercel.app/" class="inline-block text-center text-xs font-bold text-primary-bg bg-accent-cream hover:bg-text-primary hover:text-accent-cream py-2.5 px-4 border border-border-light transition-all duration-300 uppercase" target="_blank" rel="noopener">Live Preview !</a>
+                            <a href="https://ninja-impactx.vercel.app/" class="inline-block text-center text-xs font-bold text-primary-bg bg-accent-cream hover:bg-text-primary hover:text-accent-cream py-2.5 px-4 border border-border-light transition-all duration-300 uppercase" target="_blank" rel="noopener">Live Preview</a>
                             <a href="https://github.com/Devjack404/Ninja-Impact" class="inline-block text-center text-xs font-bold text-text-primary bg-panel-bg hover:bg-accent-cream hover:text-primary-bg py-2.5 px-4 border border-border-dark transition-all duration-300 uppercase" target="_blank" rel="noopener">Source Code</a>
                         </div>
                     </div>
@@ -299,7 +266,7 @@
                             <h3 class="text-lg font-sans font-bold text-text-primary mb-2 uppercase">RestuTrans</h3>
                             <p class="text-xs text-text-muted leading-relaxed mb-6">A client website for an Elf Long and Hiace rental service in Semarang, with a fleet catalog, a booking request form and ordering via WhatsApp.</p>
                         </div>
-                        <a href="https://restutrans.my.id/" class="inline-block text-center text-xs font-bold text-primary-bg bg-accent-cream hover:bg-text-primary hover:text-accent-cream py-2.5 px-4 border border-border-light transition-all duration-300 uppercase" target="_blank" rel="noopener">Live Preview !</a>
+                        <a href="https://restutrans.my.id/" class="inline-block text-center text-xs font-bold text-primary-bg bg-accent-cream hover:bg-text-primary hover:text-accent-cream py-2.5 px-4 border border-border-light transition-all duration-300 uppercase" target="_blank" rel="noopener">Live Preview</a>
                     </div>
 
                     <!-- Card 7 -->
@@ -316,42 +283,16 @@
                             <p class="text-xs text-text-muted leading-relaxed mb-6">An interactive 3D bouquet of blue roses and lilies made of thousands of glowing particles, with butterflies flying around it. Built with Three.js.</p>
                         </div>
                         <div class="grid grid-cols-2 gap-2.5">
-                            <a href="https://nilakanta.vercel.app/" class="inline-block text-center text-xs font-bold text-primary-bg bg-accent-cream hover:bg-text-primary hover:text-accent-cream py-2.5 px-4 border border-border-light transition-all duration-300 uppercase" target="_blank" rel="noopener">Live Preview !</a>
+                            <a href="https://nilakanta.vercel.app/" class="inline-block text-center text-xs font-bold text-primary-bg bg-accent-cream hover:bg-text-primary hover:text-accent-cream py-2.5 px-4 border border-border-light transition-all duration-300 uppercase" target="_blank" rel="noopener">Live Preview</a>
                             <a href="https://github.com/Devjack404/Buket-Bunga-Biru" class="inline-block text-center text-xs font-bold text-text-primary bg-panel-bg hover:bg-accent-cream hover:text-primary-bg py-2.5 px-4 border border-border-dark transition-all duration-300 uppercase" target="_blank" rel="noopener">Source Code</a>
                         </div>
                     </div>
 
-                    <!-- Card 8 -->
-                    <div class="bg-accent-bg p-6 flex flex-col justify-between hover:bg-panel-bg transition-colors duration-300">
-                        <div>
-                            <div class="flex justify-between items-center mb-4 text-[10px] text-text-muted">
-                                <span>08 / PROJECT</span>
-                                <span class="text-text-muted border border-border-dark px-2 py-0.5 bg-panel-bg transition-colors duration-300">COMING SOON</span>
-                            </div>
-                            <div class="border border-border-dark overflow-hidden mb-4 bg-primary-bg aspect-[16/10] flex items-center justify-center transition-colors duration-300">
-                                <img src="https://i.pinimg.com/736x/5f/6f/f6/5f6ff65f2b092855496399fb074014a1.jpg" alt="Project 3" class="w-full h-full object-cover filter grayscale hover:grayscale-0 transition-all duration-300">
-                            </div>
-                            <h3 class="text-lg font-sans font-bold text-text-primary mb-2 uppercase">Project</h3>
-                            <p class="text-xs text-text-muted leading-relaxed mb-6">This project will be released soon </p>
-                        </div>
-                        <a href="#" class="inline-block text-center text-xs font-bold text-text-muted bg-panel-bg py-2.5 px-4 border border-border-dark cursor-not-allowed uppercase transition-colors duration-300">Coming Soon !</a>
-                    </div>
-
-                    <!-- Card 9 -->
-                    <div class="bg-accent-bg p-6 flex md:hidden lg:flex flex-col justify-between hover:bg-panel-bg transition-colors duration-300">
-                        <div>
-                            <div class="flex justify-between items-center mb-4 text-[10px] text-text-muted">
-                                <span>09 / PROJECT</span>
-                                <span class="text-text-muted border border-border-dark px-2 py-0.5 bg-panel-bg transition-colors duration-300">COMING SOON</span>
-                            </div>
-                            <div class="border border-border-dark overflow-hidden mb-4 bg-primary-bg aspect-[16/10] flex items-center justify-center transition-colors duration-300">
-                                <img src="https://i.pinimg.com/736x/5f/6f/f6/5f6ff65f2b092855496399fb074014a1.jpg" alt="Project 3" class="w-full h-full object-cover filter grayscale hover:grayscale-0 transition-all duration-300">
-                            </div>
-                            <h3 class="text-lg font-sans font-bold text-text-primary mb-2 uppercase">Project</h3>
-                            <p class="text-xs text-text-muted leading-relaxed mb-6">This project will be released soon </p>
-                        </div>
-                        <a href="#" class="inline-block text-center text-xs font-bold text-text-muted bg-panel-bg py-2.5 px-4 border border-border-dark cursor-not-allowed uppercase transition-colors duration-300">Coming Soon !</a>
-                    </div>
+                    <!-- More projects (fills the rest of the last row) -->
+                    <a href="https://github.com/Devjack404?tab=repositories" class="lg:col-span-2 bg-accent-bg p-6 min-h-48 flex flex-col justify-between hover:bg-panel-bg transition-colors duration-300" target="_blank" rel="noopener">
+                        <span class="text-[10px] text-text-muted">// MORE_PROJECTS</span>
+                        <span class="text-2xl sm:text-3xl font-sans font-black text-text-primary uppercase tracking-tight">See more on GitHub -&gt;</span>
+                    </a>
 
                 </div>
             </div>
@@ -437,7 +378,7 @@
                                 </div>
                                 <div class="flex justify-between">
                                     <span class="text-text-muted">CREDENTIAL_ID</span>
-                                    <span class="text-text-primary">WD2025</span>
+                                    <span class="text-text-primary">QYKFRGN</span>
                                 </div>
                                 <div class="flex justify-between">
                                     <span class="text-text-muted">STATUS</span>
@@ -500,31 +441,8 @@
                         <a href="https://www.codepolitan.com/c/WD047UI/" target="_blank" class="inline-block text-center text-xs font-bold text-primary-bg bg-accent-cream hover:bg-text-primary hover:text-accent-cream py-2.5 px-4 border border-border-light transition-all duration-300 uppercase">View Certificate</a>
                     </div>
 
-                    <!-- Cert 6 -->
-                    <div class="bg-accent-bg p-6 flex flex-col justify-between hover:bg-panel-bg transition-colors duration-300">
-                        <div>
-                            <div class="flex justify-between items-center text-[9px] text-green-500 mb-4 tracking-widest font-mono">
-                                <span>SYS.LOG // VERIFIED</span>
-                                <span>[ 2025 ]</span>
-                            </div>
-                            <h3 class="text-base font-sans font-bold text-text-primary mb-4 uppercase">Coming Soon</h3>
-                            <div class="space-y-1.5 text-[11px] border-t border-border-dark pt-3 mb-6 font-mono">
-                                <div class="flex justify-between">
-                                    <span class="text-text-muted">ISSUED_BY</span>
-                                    <span class="text-text-primary">-</span>
-                                </div>
-                                <div class="flex justify-between">
-                                    <span class="text-text-muted">CREDENTIAL_ID</span>
-                                    <span class="text-text-primary">-</span>
-                                </div>
-                                <div class="flex justify-between">
-                                    <span class="text-text-muted">STATUS</span>
-                                    <span class="text-red-500">COMING SOON</span>
-                                </div>
-                            </div>
-                        </div>
-                        <a href="#" target="_blank" class="inline-block text-center text-xs font-bold text-primary-bg bg-accent-cream hover:bg-text-primary hover:text-accent-cream py-2.5 px-4 border border-border-light transition-all duration-300 uppercase">Coming Soon</a>
-                    </div>
+                    <!-- Empty cell so the last row has no gap -->
+                    <div class="hidden md:block bg-accent-bg transition-colors duration-300" aria-hidden="true"></div>
 
                 </div>
             </div>
@@ -557,9 +475,10 @@
                             type="text"
                             id="name"
                             name="name"
-                            value="Juan Richard"
+                            placeholder="Your name"
+                            autocomplete="name"
                             required
-                            class="w-full bg-accent-bg text-text-primary border-b border-border-dark focus:border-text-primary focus:outline-none py-2 px-1 text-sm tracking-wide transition-colors duration-200 font-mono"
+                            class="w-full bg-accent-bg text-text-primary border-b border-border-dark focus:border-text-primary focus:outline-none placeholder:text-text-muted/60 py-2 px-1 text-sm tracking-wide transition-colors duration-200 font-mono"
                         >
                     </div>
                 
@@ -574,9 +493,10 @@
                             type="email"
                             id="email"
                             name="email"
-                            value="juansabarofek@gmail.com"
+                            placeholder="you@example.com"
+                            autocomplete="email"
                             required
-                            class="w-full bg-accent-bg text-text-primary border-b border-border-dark focus:border-text-primary focus:outline-none py-2 px-1 text-sm tracking-wide transition-colors duration-200 font-mono"
+                            class="w-full bg-accent-bg text-text-primary border-b border-border-dark focus:border-text-primary focus:outline-none placeholder:text-text-muted/60 py-2 px-1 text-sm tracking-wide transition-colors duration-200 font-mono"
                         >
                     </div>
                 
@@ -590,9 +510,10 @@
                         <textarea
                             id="message"
                             name="message"
+                            placeholder="Tell me about your project"
                             rows="4"
                             required
-                            class="w-full bg-accent-bg text-text-primary border border-border-dark focus:border-text-primary focus:outline-none p-3 text-sm tracking-wide transition-colors duration-200 resize-none font-mono"
+                            class="w-full bg-accent-bg text-text-primary border border-border-dark focus:border-text-primary focus:outline-none placeholder:text-text-muted/60 p-3 text-sm tracking-wide transition-colors duration-200 resize-none font-mono"
                         ></textarea>
                     </div>
                 

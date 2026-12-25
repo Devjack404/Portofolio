@@ -168,10 +168,10 @@
                 </div>
                 
                 <!-- Bento grid container -->
-                <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-px bg-border-dark border border-border-dark">
+                <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-6 gap-px bg-border-dark border border-border-dark">
                     
                     <!-- Card 1 -->
-                    <div class="bg-accent-bg p-6 flex flex-col justify-between hover:bg-panel-bg transition-colors duration-300">
+                    <div class="lg:col-span-2 bg-accent-bg p-6 flex flex-col justify-between hover:bg-panel-bg transition-colors duration-300">
                         <div>
                             <div class="flex justify-between items-center mb-4 text-[10px] text-text-muted">
                                 <span>01 / POMODORO</span>
@@ -187,7 +187,7 @@
                     </div>
 
                     <!-- Card 2 -->
-                    <div class="bg-accent-bg p-6 flex flex-col justify-between hover:bg-panel-bg transition-colors duration-300">
+                    <div class="lg:col-span-2 bg-accent-bg p-6 flex flex-col justify-between hover:bg-panel-bg transition-colors duration-300">
                         <div>
                             <div class="flex justify-between items-center mb-4 text-[10px] text-text-muted">
                                 <span>02 / ART GALLERY</span>
@@ -203,7 +203,7 @@
                     </div>
 
                     <!-- Card 3 -->
-                    <div class="bg-accent-bg p-6 flex flex-col justify-between hover:bg-panel-bg transition-colors duration-300">
+                    <div class="lg:col-span-2 bg-accent-bg p-6 flex flex-col justify-between hover:bg-panel-bg transition-colors duration-300">
                         <div>
                             <div class="flex justify-between items-center mb-4 text-[10px] text-text-muted">
                                 <span>03 / JAGO BICARA</span>
@@ -219,7 +219,7 @@
                     </div>
 
                     <!-- Card 4 -->
-                    <div class="bg-accent-bg p-6 flex flex-col justify-between hover:bg-panel-bg transition-colors duration-300">
+                    <div class="lg:col-span-2 bg-accent-bg p-6 flex flex-col justify-between hover:bg-panel-bg transition-colors duration-300">
                         <div>
                             <div class="flex justify-between items-center mb-4 text-[10px] text-text-muted">
                                 <span>04 / GITFIND</span>
@@ -235,7 +235,7 @@
                     </div>
 
                     <!-- Card 5 -->
-                    <div class="bg-accent-bg p-6 flex flex-col justify-between hover:bg-panel-bg transition-colors duration-300">
+                    <div class="lg:col-span-2 bg-accent-bg p-6 flex flex-col justify-between hover:bg-panel-bg transition-colors duration-300">
                         <div>
                             <div class="flex justify-between items-center mb-4 text-[10px] text-text-muted">
                                 <span>05 / NINJA IMPACT</span>
@@ -254,7 +254,7 @@
                     </div>
 
                     <!-- Card 6 -->
-                    <div class="bg-accent-bg p-6 flex flex-col justify-between hover:bg-panel-bg transition-colors duration-300">
+                    <div class="lg:col-span-2 bg-accent-bg p-6 flex flex-col justify-between hover:bg-panel-bg transition-colors duration-300">
                         <div>
                             <div class="flex justify-between items-center mb-4 text-[10px] text-text-muted">
                                 <span>06 / RESTUTRANS</span>
@@ -269,39 +269,39 @@
                         <a href="https://restutrans.my.id/" class="inline-block text-center text-xs font-bold text-primary-bg bg-accent-cream hover:bg-text-primary hover:text-accent-cream py-2.5 px-4 border border-border-light transition-all duration-300 uppercase" target="_blank" rel="noopener">Live Preview</a>
                     </div>
 
-                    <!-- Card 7 (full width, so the last row has no empty cells) -->
-                    <div class="md:col-span-2 lg:col-span-3 bg-accent-bg p-6 grid grid-cols-1 md:grid-cols-2 gap-6 hover:bg-panel-bg transition-colors duration-300">
-                        <div class="relative border border-border-dark overflow-hidden bg-primary-bg aspect-[16/10] md:aspect-auto lg:aspect-[16/10] flex items-center justify-center transition-colors duration-300">
-                            <img src="./images/Nilakanta.webp" alt="Nilakanta 3D blue flower bouquet" class="absolute inset-0 w-full h-full object-cover filter grayscale hover:grayscale-0 transition-all duration-300">
-                        </div>
-                        <div class="flex flex-col justify-between">
+                    <!-- Card 7 -->
+                    <div class="lg:col-span-3 bg-accent-bg p-6 flex flex-col justify-between hover:bg-panel-bg transition-colors duration-300">
+                        <div>
                             <div class="flex justify-between items-center mb-4 text-[10px] text-text-muted">
                                 <span>07 / NILAKANTA</span>
                                 <span class="text-accent-cream border border-border-dark px-2 py-0.5 bg-panel-bg transition-colors duration-300">LIVE PREVIEW</span>
                             </div>
-                            <div>
-                                <h3 class="text-lg lg:text-4xl font-sans font-bold text-text-primary mb-2 lg:mb-4 uppercase lg:tracking-tight">Nilakanta</h3>
-                                <p class="text-xs lg:text-sm text-text-muted leading-relaxed mb-6">An interactive 3D bouquet of blue roses and lilies made of thousands of glowing particles, with butterflies flying around it. Built with Three.js.</p>
+                            <div class="border border-border-dark overflow-hidden mb-4 bg-primary-bg aspect-[16/10] flex items-center justify-center transition-colors duration-300">
+                                <img src="./images/Nilakanta.webp" alt="Nilakanta 3D blue flower bouquet" class="w-full h-full object-cover filter grayscale hover:grayscale-0 transition-all duration-300">
                             </div>
-                            <div class="space-y-1.5 text-[11px] border-t border-border-dark pt-3 mb-6">
-                                <div class="flex justify-between">
-                                    <span class="text-text-muted">TYPE</span>
-                                    <span class="text-text-primary">INTERACTIVE 3D</span>
-                                </div>
-                                <div class="flex justify-between">
-                                    <span class="text-text-muted">ENGINE</span>
-                                    <span class="text-text-primary">THREE.JS</span>
-                                </div>
-                                <div class="flex justify-between">
-                                    <span class="text-text-muted">CONTROL</span>
-                                    <span class="text-text-primary">DRAG TO ROTATE</span>
-                                </div>
-                            </div>
-                            <div class="grid grid-cols-2 gap-2.5">
-                                <a href="https://nilakanta.vercel.app/" class="inline-block text-center text-xs font-bold text-primary-bg bg-accent-cream hover:bg-text-primary hover:text-accent-cream py-2.5 px-4 border border-border-light transition-all duration-300 uppercase" target="_blank" rel="noopener">Live Preview</a>
-                                <a href="https://github.com/Devjack404/Buket-Bunga-Biru" class="inline-block text-center text-xs font-bold text-text-primary bg-panel-bg hover:bg-accent-cream hover:text-primary-bg py-2.5 px-4 border border-border-dark transition-all duration-300 uppercase" target="_blank" rel="noopener">Source Code</a>
-                            </div>
+                            <h3 class="text-lg font-sans font-bold text-text-primary mb-2 uppercase">Nilakanta</h3>
+                            <p class="text-xs text-text-muted leading-relaxed mb-6">An interactive 3D bouquet of blue roses and lilies made of thousands of glowing particles, with butterflies flying around it. Built with Three.js.</p>
                         </div>
+                        <div class="grid grid-cols-2 gap-2.5">
+                            <a href="https://nilakanta.vercel.app/" class="inline-block text-center text-xs font-bold text-primary-bg bg-accent-cream hover:bg-text-primary hover:text-accent-cream py-2.5 px-4 border border-border-light transition-all duration-300 uppercase" target="_blank" rel="noopener">Live Preview</a>
+                            <a href="https://github.com/Devjack404/Buket-Bunga-Biru" class="inline-block text-center text-xs font-bold text-text-primary bg-panel-bg hover:bg-accent-cream hover:text-primary-bg py-2.5 px-4 border border-border-dark transition-all duration-300 uppercase" target="_blank" rel="noopener">Source Code</a>
+                        </div>
+                    </div>
+
+                    <!-- Card 8 -->
+                    <div class="lg:col-span-3 bg-accent-bg p-6 flex flex-col justify-between hover:bg-panel-bg transition-colors duration-300">
+                        <div>
+                            <div class="flex justify-between items-center mb-4 text-[10px] text-text-muted">
+                                <span>08 / POMODEV</span>
+                                <span class="text-accent-cream border border-border-dark px-2 py-0.5 bg-panel-bg transition-colors duration-300">DESKTOP PLUGIN</span>
+                            </div>
+                            <div class="border border-border-dark overflow-hidden mb-4 bg-primary-bg aspect-[16/10] flex items-center justify-center transition-colors duration-300">
+                                <img src="./images/PomoDev.webp" alt="PomoDev settings, timer panel and weekly share card" class="w-full h-full object-cover filter grayscale hover:grayscale-0 transition-all duration-300">
+                            </div>
+                            <h3 class="text-lg font-sans font-bold text-text-primary mb-2 uppercase">PomoDev</h3>
+                            <p class="text-xs text-text-muted leading-relaxed mb-6">A Pomodoro plugin for the Dux desktop shell on Linux. It logs study time per topic, shows it as a GitHub-style heatmap and creates weekly share cards. Built with Python and QML.</p>
+                        </div>
+                        <a href="https://github.com/Devjack404/PomoDev" class="inline-block text-center text-xs font-bold text-primary-bg bg-accent-cream hover:bg-text-primary hover:text-accent-cream py-2.5 px-4 border border-border-light transition-all duration-300 uppercase" target="_blank" rel="noopener">View GitHub Project</a>
                     </div>
 
                 </div>
